@@ -50,4 +50,4 @@ See `DATA_DICTIONARY.md`. The retained target data contain 2,816 E1 ratings (88 
 
 Diagnostics and predictive checks for reported models are included as methodological support. No censored-rating fits, E3 focused Bayes factors, pooled E3 preference analysis, item-48 or going-to exclusion fits, cohort comparisons, omission-29/32 analyses, integration indices, participant subgroups, effect rankings, or unreported heterogeneity analyses are supplied or run.
 
-Data and materials remain the authors' work. This release does not assign a new reuse licence on their behalf. The author can add the chosen repository licence before public upload. No external upload has been made.
+Data and materials remain the authors' work. 
