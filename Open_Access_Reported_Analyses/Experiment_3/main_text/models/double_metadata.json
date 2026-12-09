@@ -1,0 +1,39 @@
+{
+  "model": "double",
+  "observations": 2304,
+  "participants": 96,
+  "items": 48,
+  "chains": 4,
+  "draws_per_chain": 2000,
+  "warmup_per_chain": 2000,
+  "seed": 20261106,
+  "divergences": 0,
+  "max_rhat": 1.00314072,
+  "min_ess_bulk": 1396.51185137,
+  "min_ess_tail": 1251.16729251,
+  "seconds": 29.599246978759766,
+  "pymc": "5.28.5",
+  "arviz": "0.22.0",
+  "complete_unit_draws": true,
+  "maxdepth_reached": 0,
+  "data_sha256": "2e6cf2631bee2a6922ce3327ba257beade83e3c2a075f310ac6c34d05ed0cb5c",
+  "specification": {
+    "likelihood": "Bernoulli-logit",
+    "fixed_prior_sd": 2.5,
+    "random_sd_prior": "HalfNormal(1.5)",
+    "independent_random_components": true,
+    "fixed_list_levels": [
+      2,
+      3,
+      4
+    ],
+    "condition_levels": [
+      "highlow",
+      "lowhigh"
+    ],
+    "random_terms": [
+      "intercept",
+      "condition"
+    ]
+  }
+}

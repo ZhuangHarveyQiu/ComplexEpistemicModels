@@ -1,0 +1,13 @@
+Model,Statistic,Observed,95% replicated interval
+Single,Cell choice % low,50.95,"[48.35, 53.73]"
+Single,Cell choice % high,94.01,"[92.27, 95.40]"
+Single,Participant rate SD,20.18,"[18.83, 21.54]"
+Single,Participant contrast SD,32.59,"[29.27, 34.14]"
+Single,Item rate SD,8.05,"[7.04, 9.81]"
+Single,Item contrast SD,23.40,"[19.98, 26.58]"
+Complex,Cell choice % highlow,66.49,"[63.19, 70.05]"
+Complex,Cell choice % lowhigh,61.55,"[57.98, 64.93]"
+Complex,Participant rate SD,20.71,"[18.89, 23.02]"
+Complex,Participant contrast SD,26.53,"[21.93, 30.88]"
+Complex,Item rate SD,8.22,"[6.09, 10.06]"
+Complex,Item contrast SD,12.59,"[11.07, 17.35]"

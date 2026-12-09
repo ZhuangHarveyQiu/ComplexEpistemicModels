@@ -1,0 +1,77 @@
+[
+  {
+    "model": "Experiments_1_2/pair_analysis/results/models/e2_raw.nc",
+    "source_archive": "Revision2026NOV/Experiments_1_2_Revision_Nov16/data_and_code/pair_analysis/results/models/e2_raw.nc",
+    "sha256": "d3e62702e9a7ca77125feb272aa17e79b6c2afc316423c119f5522a505ba6745"
+  },
+  {
+    "model": "Experiments_1_2/pair_analysis/results/models/e2_logit.nc",
+    "source_archive": "Revision2026NOV/Experiments_1_2_Revision_Nov16/data_and_code/pair_analysis/results/models/e2_logit.nc",
+    "sha256": "3713d3473b3649d9a42a7334092873f19d37720a96bc146514ec6d260cb08bd2"
+  },
+  {
+    "model": "Experiments_1_2/pair_analysis/results/models/e1_raw.nc",
+    "source_archive": "Revision2026NOV/Experiments_1_2_Revision_Nov16/data_and_code/pair_analysis/results/models/e1_raw.nc",
+    "sha256": "b5019935613ead1ee7f3b93f586e97ce1262a88fcfe242d3e1bbbb37bf0a3879"
+  },
+  {
+    "model": "Experiments_1_2/pair_analysis/results/models/e2_raw_wide.nc",
+    "source_archive": "Revision2026NOV/Experiments_1_2_Revision_Nov16/data_and_code/pair_analysis/results/models/e2_raw_wide.nc",
+    "sha256": "760fad1cb1a229395f767425102a36640a3b8ecda96f88451f33dc41cb15d28b"
+  },
+  {
+    "model": "Experiments_1_2/pair_analysis/results/models/e1_logit.nc",
+    "source_archive": "Revision2026NOV/Experiments_1_2_Revision_Nov16/data_and_code/pair_analysis/results/models/e1_logit.nc",
+    "sha256": "9e58674d42bdb18562841fdb81c9b549e3e80a88f3d36b8c25f50f98be3a3a1e"
+  },
+  {
+    "model": "Experiments_1_2/pair_analysis/results/models/e1_raw_wide.nc",
+    "source_archive": "Revision2026NOV/Experiments_1_2_Revision_Nov16/data_and_code/pair_analysis/results/models/e1_raw_wide.nc",
+    "sha256": "77b60c75516549686c8eb76d9fc6e2eed4308975ae0c1f554b961a6194449c6c"
+  },
+  {
+    "model": "Experiments_1_2/results/models/e2_raw.nc",
+    "source_archive": "Revision2026NOV/Experiments_1_2_Revision_Nov16/data_and_code/results/models/e2_raw.nc",
+    "sha256": "6cc88ec287866d844a89d47404e405a478c5508e2ad9e984c7ad12f127bc3295"
+  },
+  {
+    "model": "Experiments_1_2/results/models/e2_logit.nc",
+    "source_archive": "Revision2026NOV/Experiments_1_2_Revision_Nov16/data_and_code/results/models/e2_logit.nc",
+    "sha256": "2b81e697860754f77c96c48621b6830fc8af791fd8f867dfd19a3ed2c9105b67"
+  },
+  {
+    "model": "Experiments_1_2/results/models/e1_raw.nc",
+    "source_archive": "Revision2026NOV/Experiments_1_2_Revision_Nov16/data_and_code/results/models/e1_raw.nc",
+    "sha256": "05f7ede2eca57c36d2400f8134bc5cff01e5a5e3068092166429ff6787e6231b"
+  },
+  {
+    "model": "Experiments_1_2/results/models/e1_logit.nc",
+    "source_archive": "Revision2026NOV/Experiments_1_2_Revision_Nov16/data_and_code/results/models/e1_logit.nc",
+    "sha256": "ccddce71dafd859d8b70529a878a484288282eabd714eecc4e18e0e7ad3e2008"
+  },
+  {
+    "model": "Experiment_3/supplementary/models/double_without_probably.nc",
+    "source_archive": "Revision2026NOV/Experiment_3_Nov24/supplementary/models/double_without_probably.nc",
+    "sha256": "d225796d7a212b290008a46bbe4c0a4a12a0517a88c1070facae427ddc0e6ece"
+  },
+  {
+    "model": "Experiment_3/supplementary/models/e3_choice_wide.nc",
+    "source_archive": "Revision2026NOV/Experiment_3_Nov24/supplementary/models/e3_choice_wide.nc",
+    "sha256": "8b88de7bc6f98f0e7cc813c4a777c73717f9a7b6ccbb7994bbac4c2c2ee7036f"
+  },
+  {
+    "model": "Experiment_3/supplementary/models/e3_choice.nc",
+    "source_archive": "Revision2026NOV/Experiment_3_Nov24/supplementary/models/e3_choice.nc",
+    "sha256": "0211a0efd382be3ea765ad396be92c05535ec4321a5d6cf7e51390539834ea9b"
+  },
+  {
+    "model": "Experiment_3/main_text/models/double.nc",
+    "source_archive": "Revision2026NOV/Experiment_3_Nov24/main_text/models/double.nc",
+    "sha256": "54ea5fdc855d0d9c9f94af2561c3774a866815035bff2e1afc515aeb0c025ad1"
+  },
+  {
+    "model": "Experiment_3/main_text/models/single.nc",
+    "source_archive": "Revision2026NOV/Experiment_3_Nov24/main_text/models/single.nc",
+    "sha256": "528aa83a29a42fb013671d17e85e0b0747ee1c7dc6df11f9ac4489f92456ee42"
+  }
+]

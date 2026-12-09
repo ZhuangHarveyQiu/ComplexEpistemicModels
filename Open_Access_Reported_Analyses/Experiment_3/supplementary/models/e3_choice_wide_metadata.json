@@ -1,0 +1,28 @@
+{
+  "model": "e3_choice_wide",
+  "trials": 2304,
+  "pairs": 6,
+  "participants": 96,
+  "items": 48,
+  "draws_per_chain": 4000,
+  "warmup_per_chain": 4000,
+  "chains": 4,
+  "order_SD_prior_scale": 1,
+  "divergences": 0,
+  "max_rhat": 1.006694,
+  "min_ess_bulk": 976.241153,
+  "min_ess_tail": 1214.841596,
+  "posterior_predictive_outside_0_100": null,
+  "prior_predictive_native_quantiles": [
+    0.0,
+    0.0,
+    1.0
+  ],
+  "prior_predictive_outside_0_100": null,
+  "seconds": 79.92362403869629,
+  "pymc": "5.28.5",
+  "arviz": "0.22.0",
+  "pop_max_rhat": 1.00669412,
+  "pop_min_ess_bulk": 976.24115332,
+  "pop_min_ess_tail": 1214.84159577
+}

@@ -1,0 +1,11 @@
+numpy==2.4.6
+pandas==3.1.2
+scipy==1.18.1
+xarray==2026.9.0
+h5netcdf==1.8.3
+h5py==3.16.0
+arviz==0.22.0
+matplotlib==3.11.2
+pymc==5.28.5
+nutpie==0.16.5
+# Only optional focused-model refitting additionally requires jax and numpyro.

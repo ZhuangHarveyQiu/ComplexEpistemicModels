@@ -1,0 +1,7 @@
+Model,Observed pair contrasts covered,Predictions outside scale %
+e1 logit,8 / 8,0.00
+e1 raw,8 / 8,6.86
+e1 raw wide,8 / 8,6.85
+e2 logit,8 / 8,0.00
+e2 raw,8 / 8,4.36
+e2 raw wide,8 / 8,4.33

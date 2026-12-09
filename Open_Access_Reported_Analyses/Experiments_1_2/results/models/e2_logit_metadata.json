@@ -1,0 +1,17 @@
+{
+  "model": "e2_logit",
+  "observations": 2560,
+  "participants": 80,
+  "items": 32,
+  "seconds": 35.80871391296387,
+  "chains": 4,
+  "draws_per_chain": 2000,
+  "warmup_per_chain": 2000,
+  "divergences": 0,
+  "max_rhat": 1.01,
+  "min_ess_bulk": 480.0,
+  "min_ess_tail": 499.0,
+  "pymc": "5.28.5",
+  "arviz": "0.22.0",
+  "predicted_fraction_outside_0_100": 0.0
+}

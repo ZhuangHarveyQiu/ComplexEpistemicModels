@@ -1,0 +1,385 @@
+list,item,condition,prompt,choices,pair
+1,1,highlow,"A group of friends has lost their 11th member. They take bets on where she might be, and decide that she probably might have run off to take a nap.","6 friends bet she probably had run off to take a nap.
+7 friends bet she might have run off to take a nap.",probably_might
+1,2,lowhigh,"Jenny and her 9 friends have a gambling problem. They take bets on whether their food is going to arrive in the next half hour, and decide that it may certainly arrive soon.","6 people bet that the food is certainly going to arrive soon.
+8 people bet that the food may arrive soon.",certainly_may
+1,3,high,"10 club members vote on who to elect treasurer. At the end, they think that Flora is definitely going to become treasurer.","6 members think Flora is going to become treasurer. 
+8 members think Flora is going to become treasurer.",definitely_may
+1,4,low,"10 colleagues are trying to figure out where to have their bi-annual company dinner, after a discussion, it seems like they might go to Chili’s.","6 members support going to Chili’s.
+8 members support going to Chili’s.",definitely_might
+1,5,highlow,"The board is hiring a new secretary. 10 members meet to discuss a particular candidate, and in the end, it seems that Suzan certainly might get the job.","6 members claim they are certainly in favor of Suzan getting the job.
+8 members claim they might be in favor of Suzan getting the job.",certainly_might
+1,6,lowhigh,"10 men on the Elk Lodge committee are voting on the chili contest. After discussing the nuanced flavors of the various chilies, it seems that the jerky chili might probably win.","6 men agree that the jerky chili probably tastes the best.
+7 men agree that the jerky chili might taste the best.",probably_might
+1,7,high,"The 10 Girl Scouts of Troop 47 are voting on the Girl of the Year. After discussing the merits of each girl's actions, it seems that Daisy is certainly going to receive the honor.","6 girls want Daisy to receive the honor.
+8 girls want Daisy to receive the honor.",certainly_may
+1,8,low,"The 10 Boy Scouts of Troop 19 are voting on the best campground. After discussing the merits of each option, it seems that Elk Ridge Lake may be voted the best.","6 boys believe Elk Ridge Lake is the best.
+8 boys believe Elk Ridge Lake is the best.",certainly_may
+1,9,highlow,"Ms. Marselle’s 10 kindergarteners are arguing about which book to read for story time. When Ms. Marselle finally gets them to quiet down, it seems that they definitely might agree to read “Annie and the Regular-sized Carrot”.","6 kindergarteners say they definitely agree to read “Annie and the Regular-sized Carrot"".
+8 kindergarteners say they might agree to read “Annie and the Regular-sized Carrot"".",definitely_might
+1,10,lowhigh,"10 children are trying to decide what to do on a very hot day. They debate, and it seems they might probably go swimming.","6 children express they probably want to go swimming. 
+7 children express they might want to go swimming.",probably_might
+1,11,high,"10 friends are trying to decide what to bring to the picnic, and they decide they are probably going to bring burgers.","6 friends agree to bring burgers.
+7 friends agree to bring burgers.",probably_might
+1,12,low,"10 people get stuck in an elevator, and discuss what the best fruit is to pass the time. They conclude that watermelon might be the best fruit.","6 people conclude that watermelon is the best fruit.
+8 people conclude that watermelon is the best fruit.",certainly_might
+1,13,highlow,"A group of 10 friends are deciding whether or not to buy tickets to the new Jonas Brothers concert. After further discussion, they certainly might go to the concert.","6 friends say they certainly support going to the concert.
+8 friends say they might support going to the concert.",certainly_might
+1,14,lowhigh,A family of 10 is deciding where to go on vacation. They ultimately decide that they might definitely visit Hawaii.,"6 family members say they are definitely going to vote for Hawaii.
+8 family members say they might vote for Hawaii.",definitely_might
+1,15,high,10 volunteers are working at the adoption center when someone comes in with a stray cat for them. The volunteers are deciding what they’re going to name the cat. They decide that they are definitely going to name the cat Toonces.,"6 volunteers agree to name the cat Toonces.
+8 volunteers agree to name the cat Toonces.",definitely_may
+1,16,low,"A 10 person group is trying to come up with a name for their band. After much deliberation, they may name themselves The Yellow Jackets.","6 group members want to name themselves The Yellow Jackets.
+8 group members want to name themselves The Yellow Jackets.",definitely_may
+1,17,highlow,"10 students need to elect their class president. By general consensus, they definitely might elect Alex.","6 students say they are definitely going to vote for Alex.
+8 students say they might vote for Alex.",definitely_might
+1,18,lowhigh,10 students on the student council must vote for someone to be Homecoming Queen. They may certainly vote for Natalie.,"6 students are certainly going to vote for Natalie.
+8 students may vote for Natalie.",certainly_may
+1,19,high,10 coworkers are choosing which book they would bring if they were stranded on a desert island. They say it certainly is “The Swiss Family Robinson”.,"6 coworkers are going to choose “The Swiss Family Robinson”.
+8 coworkers are going to choose “The Swiss Family Robinson”.",certainly_might
+1,20,low,"10 lab members are choosing which day would work best for their end of year party. After they all respond, it seems that Tuesday may work for the party.","6 lab members agree Tuesday works for the party.
+8 lab members agree Tuesday works for the party.",definitely_may
+1,21,highlow,"10 ladies on the church committee are voting on the best pie competition. After deliberation, Mrs. Gherkin’s blueberry pie certainly may win the purple ribbon.","6 ladies on the church committee agree they are certainly going to vote for Mrs. Gherkin’s blueberry pie.
+8 ladies on the church committee agree they may vote for Mrs. Gherkin’s blueberry pie.",certainly_may
+1,22,lowhigh,"At the dog show a committee of 10 judges discusses which dog should win Crowd Favorite, and concludes that Kibbles the wiener dog may certainly get the prize.","6 judges conclude Kibbles certainly deserves the prize.
+8 judges conclude Kibbles may deserve the prize.",certainly_may
+1,23,high,"The office has a budget excess and 10 employees need to decide what supplies they most need. After arguing, it seems that they are certainly going to get a new copy machine.","6 employees decide they need a new copy machine. 
+8 employees decide they need a new copy machine.",certainly_might
+1,24,low,"One of the programs in the Parks and Recreation department is going to lose funding, 10 heads of department meet to discuss which is the least valuable, and conclude that they might shut down animal control.","6 heads of department conclude that animal control is the least valuable.
+8 heads of department conclude that animal control is the least valuable.",certainly_might
+1,25,highlow,"10 friends are graduating from college and have to decide where to have their party. As the day gets closer, it seems like they definitely may rent an Airbnb.","6 friends agree they are definitely going to support renting an Airbnb.
+8 friends agree they may support renting an Airbnb.",definitely_may
+1,26,lowhigh,"10 family members are trying to choose where to have their reunion. They decide to take a vote, and it seems they may definitely have it at the park.","6 family members claim they are definitely going to vote to have it at the park. 
+8 family members claim they may vote to have it at the park.",definitely_may
+1,27,high,"10 friends want to go see a new movie, but are having a hard time deciding which one. They talk it over, and it seems they are definitely going to see ""Endgame"".","6 friends are in favor of going to see ""Endgame"".
+8 friends are in favor of going to see ""Endgame"".",definitely_might
+1,28,low,"At the state fair, 10 judges vote on the best looking pig, and decide it might be Swiney-Todd.","6 judges decide it is Swiney-Todd.
+8 judges decide it is Swiney-Todd.",definitely_might
+1,29,highlow,"10 members of a fraternity are deciding what to invest in. After discussion, it seems they probably might buy a houseboat.","6 members decide they probably back buying a houseboat.
+7 members decide they might back buying a houseboat.",probably_might
+1,30,lowhigh,"10 roommates are figuring out where they are going out for dinner. After much deliberation, the group might probably go to Thai Canteen.","6 roommates say they are probably going to Thai Canteen.
+7 roommates say they might go to Thai Canteen.",probably_might
+1,31,high,"10 employees are trying to decide what to give their boss for her birthday. After some debate, it seems they probably are going to give their boss a gift certificate.","6 employees agree to give their boss a gift certificate.
+7 employees agree to give their boss a gift certificate.",probably_may
+1,32,low,"A large family just adopted a puppy. 10 family members want to choose the name for their new puppy together. After discussing, they may name the puppy Maslow.","6 family members want to name the puppy Maslow.
+7 family members want to name the puppy Maslow.",probably_may
+1,33,highlow,"10 friends are making plans for the weekend. After some debate, they probably may go to the beach.","6 friends decide they probably want to go to the beach.
+7 friends decide they may want to go to the beach.",probably_may
+1,34,lowhigh,"10 students decide to form a study group. They discuss what day of the week to meet, and it seems they may probably meet on Tuesdays.","6 students decide they probably prefer to meet on Tuesdays.
+7 students decide they may prefer to meet on Tuesdays.",probably_may
+1,35,high,"10 singers want to perform a musical together. They vote to decide which musical to perform, and it seems they are probably going to perform “Chicago”.","6 singers vote to perform “Chicago”.
+7 singers vote to perform “Chicago”.",probably_may
+1,36,low,"10 neighbors are deciding how to repair their neighborhood. After discussing, they may choose to fill the potholes.","6 neighbors are in favor of filling the potholes.
+7 neighbors are in favor of filling the potholes.",probably_may
+1,37,highlow,"10 teachers in the history department discuss choosing a movie to show their students. After some debate, they probably may show “Gladiator” to their students.","6 teachers agree they are probably for showing “Gladiator”.
+7 teachers agree they may be for showing “Gladiator”.",probably_may
+1,38,lowhigh,"10 children want to have a tea party together. They vote on what kind of tea to drink, and may probably choose peppermint.","6 children admit they are probably going to choose peppermint.
+7 children admit they may choose peppermint.",probably_may
+1,39,high,"10 passengers on a train are guessing how long it is going to take to reach their destination. At the end of the debate, they are certainly going to agree that it is going to take an hour.","6 passengers believe it is going to take an hour.
+8 passengers believe it is going to take an hour.",certainly_may
+1,40,low,"A group of 10 hikers come to a fork in the trail. They discuss which path looks like more fun to take, and it seems they may hike on the path going downhill.","6 hikers think they are going to hike on the path going downhill.
+8 hikers think they are going to hike on the path going downhill.",certainly_may
+1,41,highlow,10 librarians are discussing which novelist to invite for a book reading. It seems they certainly might invite Sue Monk Kidd.,"6 librarians claim they are certainly going to vote to invite Sue Monk Kidd.
+8 librarians claim they might vote to invite Sue Monk Kidd.",certainly_might
+1,42,lowhigh,"A group of 10 coworkers want to go on vacation together. After discussing, they might certainly all go to Paris together.","6 coworkers decide they certainly want to go to Paris together.
+8 coworkers decide they might want to go to Paris together.",certainly_might
+1,43,high,"A book club is choosing the next book to read. After the 10 members vote, it seems they are definitely going to read “Great Expectations”.","6 members want to read ""Great Expectations"" next.
+8 members want to read ""Great Expectations"" next.",definitely_may
+1,44,low,10 cooks at a restaurant are discussing next week’s menu. It seems they may serve pork chops next week.,"6 cooks are for serving pork chops.
+8 cooks are for serving pork chops.",definitely_may
+1,45,highlow,"10 children discuss what to do after school. After they discuss their options, they definitely might choose to play freeze tag.","6 children think playing freeze tag is definitely the best thing to do after school.
+8 children think playing freeze tag might be the best thing to do after school.",definitely_might
+1,46,lowhigh,"10 astronomers discover a new star and discuss what to name it. After casting their votes, they might definitely name the star Caerus.","6 astronomers think Caerus is definitely the best name for the star.
+8 astronomers think Caerus might be the best name for the star.",definitely_might
+1,47,high,"A group of 10 investors discuss which industry to invest in. By the end of the debate, it seems they are probably going to invest in solar energy.","6 investors want to invest in solar energy.
+7 investors want to invest in solar energy.",probably_might
+1,48,low,"10 committee members are deciding the name for a new park. After discussing, they are probably going to name the new park after President Obama.","6 members vote to name the park after President Obama.
+7 members vote to name the park after President Obama.",probably_might
+2,1,lowhigh,"A group of friends has lost their 11th member. They take bets on where she might be, and decide that she might probably have run off to take a nap.","6 friends bet she probably had run off to take a nap.
+7 friends bet she might have run off to take a nap.",probably_might
+2,2,high,"Jenny and her 9 friends have a gambling problem. They take bets on whether their food is going to arrive in the next half hour, and decide that it is certainly going to arrive soon.","6 people bet that the food is going to arrive soon.
+8 people bet that the food is going to arrive soon.",certainly_may
+2,3,low,"10 club members vote on who to elect treasurer. At the end, they think that Flora may become treasurer.","6 members think Flora is going to become treasurer. 
+8 members think Flora is going to become treasurer.",definitely_may
+2,4,highlow,"10 colleagues are trying to figure out where to have their bi-annual company dinner, after a discussion, it seems like they definitely might go to Chili’s.","6 members say they definitely support going to Chili’s.
+8 members say they might support going to Chili’s.",definitely_might
+2,5,lowhigh,"The board is hiring a new secretary. 10 members meet to discuss a particular candidate, and in the end, it seems that Suzan might certainly get the job.","6 members claim they are certainly in favor of Suzan getting the job.
+8 members claim they might be in favor of Suzan getting the job.",certainly_might
+2,6,high,"10 men on the Elk Lodge committee are voting on the chili contest. After discussing the nuanced flavors of the various chilies, it seems that the jerky chili is probably going to win.","6 men agree that the jerky chili tastes the best.
+7 men agree that the jerky chili tastes the best.",probably_might
+2,7,low,"The 10 Girl Scouts of Troop 47 are voting on the Girl of the Year. After discussing the merits of each girl's actions, it seems that Daisy may receive the honor.","6 girls want Daisy to receive the honor.
+8 girls want Daisy to receive the honor.",certainly_may
+2,8,highlow,"The 10 Boy Scouts of Troop 19 are voting on the best campground. After discussing the merits of each option, it seems that Elk Ridge Lake certainly may be voted the best.","6 boys believe Elk Ridge Lake is certainly the best.
+8 boys believe Elk Ridge Lake may be the best.",certainly_may
+2,9,lowhigh,"Ms. Marselle’s 10 kindergarteners are arguing about which book to read for story time. When Ms. Marselle finally gets them to quiet down, it seems that they might definitely agree to read ""Annie and the Regular-sized Carrot"".","6 kindergarteners say they definitely agree to read “Annie and the Regular-sized Carrot"".
+8 kindergarteners say they might agree to read “Annie and the Regular-sized Carrot"".",definitely_might
+2,10,high,"10 children are trying to decide what to do on a very hot day, they debate, and it seems they are probably going to go swimming.","6 children want to go swimming.
+7 children want to go swimming.",probably_might
+2,11,low,"10 friends are trying to decide what to bring to the picnic, and they decide they might bring burgers.","6 friends agree to bring burgers.
+7 friends agree to bring burgers.",probably_might
+2,12,highlow,"10 people get stuck in an elevator, and discuss what the best fruit is to pass the time. They conclude that watermelon certainly might be the best fruit.","6 people conclude that watermelon is certainly the best fruit.
+8 people conclude that watermelon might be the best fruit.",certainly_might
+2,13,lowhigh,"A group of 10 friends are deciding whether or not to buy tickets to the new Jonas Brothers concert. After further discussion, they might certainly go to the concert.","6 friends say they certainly support going to the concert.
+8 friends say they might support going to the concert.",certainly_might
+2,14,high,A family of 10 is deciding where to go on vacation. They ultimately decide that they are definitely going to visit Hawaii.,"6 family members are going to vote for Hawaii.
+8 family members are going to vote for Hawaii.",definitely_might
+2,15,low,10 volunteers are working at the adoption center when someone comes in with a stray cat for them. The volunteers are deciding what they’re going to name the cat. They decide that they may name the cat Toonces.,"6 volunteers agree to name the cat Toonces.
+8 volunteers agree to name the cat Toonces.",definitely_may
+2,16,highlow,"A 10 person group is trying to come up with a name for their band. After much deliberation, they definitely may name themselves The Yellow Jackets.","6 group members agree they definitely want to name themselves The Yellow Jackets.
+8 group members agree they may want to name themselves The Yellow Jackets.",definitely_may
+2,17,lowhigh,"10 students need to elect their class president. By general consensus, they might definitely elect Alex.","6 students say they are definitely going to vote for Alex.
+8 students say they might vote for Alex.",definitely_might
+2,18,high,10 students on the student council must vote for someone to be Homecoming Queen. They are certainly going to vote for Natalie.,"6 students are going to vote for Natalie.
+8 students are going to vote for Natalie.",certainly_may
+2,19,low,10 coworkers are choosing which book they would bring if they were stranded on a desert island. They say it might be “The Swiss Family Robinson”.,"6 coworkers are going to choose “The Swiss Family Robinson”.
+8 coworkers are going to choose “The Swiss Family Robinson”.",certainly_might
+2,20,highlow,"10 lab members are choosing which day would work best for their end of year party. After they all respond, it seems that Tuesday definitely may work for the party.","6 lab members agree that Tuesday definitely works for the party.
+8 lab members agree Tuesday may work for the party.",definitely_may
+2,21,lowhigh,"10 ladies on the church committee are voting on the pie competition. After deliberation, Mrs. Gherkin’s blueberry pie may certainly win the purple ribbon.","6 ladies on the church committee agree they are certainly going to vote for Mrs. Gherkin’s blueberry pie.
+8 ladies on the church committee agree they may vote for Mrs. Gherkin’s blueberry pie.",certainly_may
+2,22,high,"At the dog show a committee of 10 judges discusses which dog should win Crowd Favorite, and concludes that Kibbles the wiener dog is certainly going to get the prize.","6 judges conclude Kibbles deserves the prize. 
+8 judges conclude Kibbles deserves the prize.",certainly_may
+2,23,low,"The office has a budget excess and 10 employees need to decide what supplies they most need. After arguing, it seems that they might get a new copy machine.","6 employees decide they need a new copy machine. 
+8 employees decide they need a new copy machine.",certainly_might
+2,24,highlow,"One of the programs in the Parks and Recreation department is going to lose funding, 10 heads of department meet to discuss which is the least valuable, and conclude that they certainly might shut down animal control.","6 heads of department conclude that animal control is certainly the least valuable.
+8 heads of department conclude that animal control might be the least valuable.",certainly_might
+2,25,lowhigh,"10 friends are graduating from college and have to decide where to have their party. As the day gets closer, it seems like they may definitely rent an Airbnb.","6 friends agree they are definitely going to support renting an Airbnb.
+8 friends agree they may support renting an Airbnb.",definitely_may
+2,26,high,"10 family members are trying to choose where to have their reunion. They decide to take a vote, and it seems they are definitely having it at the park.","6 family members vote to have it at the park.
+8 family members vote to have it at the park.",definitely_may
+2,27,low,"10 friends want to go see a new movie, but are having a hard time deciding which one. They talk it over, and it seems they might go to see ""Endgame"".","6 friends are in favor of going to see ""Endgame"".
+8 friends are in favor of going to see ""Endgame"".",definitely_might
+2,28,highlow,"At the state fair, 10 judges vote on the best looking pig, and decide it definitely might be Swiney-Todd.","6 judges decide it is definitely Swiney-Todd.
+8 judges decide it might be Swiney-Todd.",definitely_might
+2,29,lowhigh,"10 members of a fraternity are deciding what to invest in. After discussion, it seems they might probably buy a houseboat.","6 members decide they probably back buying a houseboat.
+7 members decide they might back buying a houseboat.",probably_might
+2,30,high,"10 roommates are figuring out where they are going out for dinner. After much deliberation, the group is probably going to go to Thai Canteen.","6 roommates say they are going to Thai Canteen.
+7 roommates say they are going to Thai Canteen.",probably_might
+2,31,low,"10 employees are trying to decide what to give their boss for her birthday. After some debate, it seems they may give their boss a gift certificate.","6 employees agree to give their boss a gift certificate.
+7 employees agree to give their boss a gift certificate.",probably_may
+2,32,highlow,"A large family just adopted a puppy. 10 family members want to choose the name for their new puppy together. After discussing, they probably may name the puppy Maslow.","6 family members admit they probably want to name the puppy Maslow.
+7 family members admit they may want to name the puppy Maslow.",probably_may
+2,33,lowhigh,"10 friends are making plans for the weekend. After some debate, they may probably go to the beach.","6 friends decide they probably want to go to the beach.
+7 friends decide they may want to go to the beach.",probably_may
+2,34,high,"10 students decide to form a study group. They discuss what day of the week to meet, and it seems they are probably going to meet on Tuesdays.","6 students prefer to meet on Tuesdays.
+7 students prefer to meet on Tuesdays.",probably_may
+2,35,low,"10 singers want to perform a musical together. They vote to decide which musical to perform, and it seems they may perform “Chicago”.","6 singers vote to perform “Chicago”.
+7 singers vote to perform “Chicago”.",probably_may
+2,36,highlow,"10 neighbors are deciding how to repair their neighborhood. After discussing, they probably may choose to fill the potholes.","6 neighbors agree they are probably in favor of filling the potholes.
+7 neighbors agree they may be in favor of filling the potholes.",probably_may
+2,37,lowhigh,"10 teachers in the history department discuss choosing a movie to show their students. After some debate, they may probably show “Gladiator” to their students.","6 teachers agree they are probably for showing “Gladiator”.
+7 teachers agree they may be for showing “Gladiator”.",probably_may
+2,38,high,"10 children want to have a tea party together. They vote on what kind of tea to drink, and are probably going to choose peppermint.","6 children choose peppermint.
+7 children choose peppermint.",probably_may
+2,39,low,"10 passengers on a train are guessing how long it is going to take to reach their destination. At the end of the debate, they may agree that it is going to take an hour.","6 passengers believe it is going to take an hour.
+8 passengers believe it is going to take an hour.",certainly_may
+2,40,highlow,"A group of 10 hikers come to a fork in the trail. They discuss which path looks like more fun to take, and it seems they certainly may hike on the path going downhill.","6 hikers think they are certainly going to hike on the path going downhill.
+8 hikers think they may hike on the path going downhill.",certainly_may
+2,41,lowhigh,10 librarians are discussing which novelist to invite for a book reading. It seems they might certainly invite Sue Monk Kidd.,"6 librarians claim they are certainly going to vote to invite Sue Monk Kidd.
+8 librarians claim they might vote to invite Sue Monk Kidd.",certainly_might
+2,42,high,"A group of 10 coworkers want to go on vacation together. After discussing, they are certainly going to go to Paris together.","6 coworkers want to go to Paris together.
+8 coworkers want to go to Paris together.",certainly_might
+2,43,low,"A book club is choosing the next book to read. After the 10 members vote, it seems they may read “Great Expectations”.","6 members want to read ""Great Expectations"" next.
+8 members want to read ""Great Expectations"" next.",definitely_may
+2,44,highlow,10 cooks at a restaurant are discussing next week’s menu. It seems they definitely may serve pork chops next week.,"6 cooks decide they are definitely for serving pork chops.
+8 cooks decide they may be for serving pork chops.",definitely_may
+2,45,lowhigh,"10 children discuss what to do after school. After they discuss their options, they might definitely choose to play freeze tag.","6 children think playing freeze tag is definitely the best thing to do after school.
+8 children think playing freeze tag might be the best thing to do after school.",definitely_might
+2,46,high,"10 astronomers discover a new star and discuss what to name it. After casting their votes, they are definitely going to name the star Caerus.","6 astronomers think Caerus is the best name for the star.
+8 astronomers think Caerus is the best name for the star.",definitely_might
+2,47,low,"A group of 10 investors discuss which industry to invest in. By the end of the debate, it seems they might invest in solar energy.","6 investors want to invest in solar energy.
+7 investors want to invest in solar energy.",probably_might
+2,48,highlow,"10 committee members are deciding the name for a new park. After discussing, they probably might name the new park after President Obama.","6 members claim they are probably going to vote to name the park after President Obama.
+7 members claim they might vote to name the park after President Obama.",probably_might
+3,1,high,"A group of friends has lost their 11th member. They take bets on where she might be, and decide that she probably had run off to take a nap.","6 friends bet she had run off to take a nap.
+7 friends bet she had run off to take a nap.",probably_might
+3,2,low,"Jenny and her 9 friends have a gambling problem. They take bets on whether their food is going to arrive in the next half hour, and decide that it may arrive soon.","6 people bet that the food is going to arrive soon.
+8 people bet that the food is going to arrive soon.",certainly_may
+3,3,highlow,"10 club members vote on who to elect treasurer. At the end, they think that Flora definitely may become treasurer.","6 members think Flora is definitely going to become treasurer.
+8 members think Flora may become treasurer.",definitely_may
+3,4,lowhigh,"10 colleagues are trying to figure out where to have their bi-annual company dinner, after a discussion, it seems like they might definitely go to Chili’s.","6 members say they definitely support going to Chili’s.
+8 members say they might support going to Chili’s.",definitely_might
+3,5,high,"The board is hiring a new secretary. 10 members meet to discuss a particular candidate, and in the end, it seems that Suzan is certainly going to get the job.","6 members are in favor of Suzan getting the job.
+8 members are in favor of Suzan getting the job.",certainly_might
+3,6,low,"10 men on the Elk Lodge committee are voting on the chili contest. After discussing the nuanced flavors of the various chilies, it seems that the jerky chili might win.","6 men agree that the jerky chili tastes the best.
+7 men agree that the jerky chili tastes the best.",probably_might
+3,7,highlow,"The 10 Girl Scouts of Troop 47 are voting on the Girl of the Year. After discussing the merits of each girl's actions, it seems that Daisy certainly may receive the honor.","6 girls say they certainly want Daisy to receive the honor.
+8 girls say they may want Daisy to receive the honor.",certainly_may
+3,8,lowhigh,"The 10 Boy Scouts of Troop 19 are voting on the best campground. After discussing the merits of each option, it seems that Elk Ridge Lake may certainly be voted the best.","6 boys believe Elk Ridge Lake is certainly the best.
+8 boys believe Elk Ridge Lake may be the best.",certainly_may
+3,9,high,"Ms. Marselle’s 10 kindergarteners are arguing about which book to read for story time. When Ms. Marselle finally gets them to quiet down, it seems that they are definitely going to agree to read ""Annie and the Regular-sized Carrot"".","6 kindergarteners say they agree to read “Annie and the Regular-sized Carrot"".
+8 kindergarteners say they agree to read “Annie and the Regular-sized Carrot"".",definitely_might
+3,10,low,"10 children are trying to decide what to do on a very hot day, they debate, and it seems they might go swimming.","6 children want to go swimming.
+7 children want to go swimming.",probably_might
+3,11,highlow,"10 friends are trying to decide what to bring to the picnic, and they decide they probably might bring burgers.","6 friends agree they probably support bringing burgers.
+7 friends agree they might support bringing burgers.",probably_might
+3,12,lowhigh,"10 people get stuck in an elevator, and discuss what the best fruit is to pass the time. They conclude that watermelon might certainly be the best fruit.","6 people conclude that watermelon is certainly the best fruit.
+8 people conclude that watermelon might be the best fruit.",certainly_might
+3,13,high,"A group of 10 friends are deciding whether or not to buy tickets to the new Jonas Brothers concert. After further discussion, they are certainly going to go to the concert.","6 friends support going to the concert.
+8 friends support going to the concert.",certainly_might
+3,14,low,A family of 10 is deciding where to go on vacation. They ultimately decide that they might visit Hawaii.,"6 family members are going to vote for Hawaii.
+8 family members are going to vote for Hawaii.",definitely_might
+3,15,highlow,10 volunteers are working at the adoption center when someone comes in with a stray cat for them. The volunteers are deciding what they’re going to name the cat. They decide that they definitely may name the cat Toonces.,"6 volunteers say that they definitely agree to name the cat Toonces.
+8 volunteers say that they may agree to name the cat Toonces.",definitely_may
+3,16,lowhigh,"A 10 person group is trying to come up with a name for their band. After much deliberation, they may definitely name themselves The Yellow Jackets.","6 group members agree they definitely want to name themselves The Yellow Jackets.
+8 group members agree they may want to name themselves The Yellow Jackets.",definitely_may
+3,17,high,"10 students need to elect their class president. By general consensus, they are definitely going to elect Alex.","6 students are going to vote for Alex.
+8 students are going to vote for Alex.",definitely_might
+3,18,low,10 students on the student council must vote for someone to be Homecoming Queen. They may vote for Natalie.,"6 students are going to vote for Natalie.
+8 students are going to vote for Natalie.",certainly_may
+3,19,highlow,10 coworkers are choosing which book they would bring if they were stranded on a desert island. They say it certainly might be “The Swiss Family Robinson”.,"6 coworkers admit they are certainly going to choose “The Swiss Family Robinson”.
+8 coworkers admit they might choose “The Swiss Family Robinson”.",certainly_might
+3,20,lowhigh,"10 lab members are choosing which day would work best for their end of year party. After they all respond, it seems that Tuesday may definitely work for the party.","6 lab members agree that Tuesday definitely works for the party.
+8 lab members agree Tuesday may work for the party.",definitely_may
+3,21,high,"10 ladies on the church committee are voting on the best pie competition. After deliberation, Mrs. Gherkin’s blueberry pie is certainly going to win the purple ribbon.","6 ladies on the church committee are going to vote for Mrs. Gherkin’s blueberry pie.
+8 ladies on the church committee are going to vote for Mrs. Gherkin’s blueberry pie.",certainly_may
+3,22,low,"At the dog show a committee of 10 judges discusses which dog should win Crowd Favorite, and concludes that Kibbles the wiener dog may get the prize.","6 judges conclude Kibbles deserves the prize. 
+8 judges conclude Kibbles deserves the prize.",certainly_may
+3,23,highlow,"The office has a budget excess and 10 employees need to decide what supplies they most need. After arguing, it seems that they certainly might get a new copy machine.","6 employees decide they certainly need a new copy machine.
+8 employees decide they might need a new copy machine.",certainly_might
+3,24,lowhigh,"One of the programs in the Parks and Recreation department is going to lose funding, 10 heads of department meet to discuss which is the least valuable, and conclude that they might certainly shut down animal control.","6 heads of department conclude that animal control is certainly the least valuable.
+8 heads of department conclude that animal control might be the least valuable.",certainly_might
+3,25,high,"10 friends are graduating from college and have to decide where to have their party. As the day gets closer, it seems like they are definitely going to rent an Airbnb.","6 friends agree they are going to support renting an Airbnb.
+8 friends agree they are going to support renting an Airbnb.",definitely_may
+3,26,low,"10 family members are trying to choose where to have their reunion. They decide to take a vote, and it seems they may have it at the park.","6 family members vote to have it at the park.
+8 family members vote to have it at the park.",definitely_may
+3,27,highlow,"10 friends want to go see a new movie, but are having a hard time deciding which one. They talk it over, and it seems they definitely might go to see ""Endgame"".","6 friends claim they are definitely in favor of going to see ""Endgame"".
+8 friends claim they might be in favor of going to see ""Endgame"".",definitely_might
+3,28,lowhigh,"At the state fair, 10 judges vote on the best looking pig, and decide it might definitely be Swiney-Todd.","6 judges decide it is definitely Swiney-Todd.
+8 judges decide it might be Swiney-Todd.",definitely_might
+3,29,high,"10 members of a fraternity are deciding what to invest in. After discussion, it seems they are probably buying a houseboat.","6 members back buying a houseboat. 
+7 members back buying a houseboat.",probably_might
+3,30,low,"10 roommates are figuring out where they are going out for dinner. After much deliberation, the group might go to Thai Canteen.","6 roommates say they are going to Thai Canteen.
+7 roommates say they are going to Thai Canteen.",probably_might
+3,31,highlow,"10 employees are trying to decide what to give their boss for her birthday. After some debate, it seems they probably may give their boss a gift certificate.","6 employees agree they probably support giving their boss a gift certificate.
+7 employees agree they may support giving their boss a gift certificate.",probably_may
+3,32,lowhigh,"A large family just adopted a puppy. 10 family members want to choose the name for their new puppy together. After discussing, they may probably name the puppy Maslow.","6 family members admit they probably want to name the puppy Maslow.
+7 family members admit they may want to name the puppy Maslow.",probably_may
+3,33,high,"10 friends are making plans for the weekend. After some debate, they are probably going to go to the beach.","6 friends want to go to the beach.
+7 friends want to go to the beach.",probably_may
+3,34,low,"10 students decide to form a study group. They discuss what day of the week to meet, and it seems they may meet on Tuesdays.","6 students prefer to meet on Tuesdays.
+7 students prefer to meet on Tuesdays.",probably_may
+3,35,highlow,"10 singers want to perform a musical together. They vote to decide which musical to perform, and it seems they probably may perform “Chicago”.","6 singers say they are probably going to vote to perform “Chicago”.
+7 singers say they may vote to perform “Chicago”.",probably_may
+3,36,lowhigh,"10 neighbors are deciding how to repair their neighborhood. After discussing, they may probably choose to fill the potholes.","6 neighbors agree they are probably in favor of filling the potholes.
+7 neighbors agree they may be in favor of filling the potholes.",probably_may
+3,37,high,"10 teachers in the history department discuss choosing a movie to show their students. After some debate, they are probably going to show “Gladiator” to their students.","6 teachers are for showing “Gladiator”.
+7 teachers are for showing “Gladiator”.",probably_may
+3,38,low,"10 children want to have a tea party together. They vote on what kind of tea to drink, and may choose peppermint.","6 children choose peppermint.
+7 children choose peppermint.",probably_may
+3,39,highlow,"10 passengers on a train are guessing how long it is going to take to reach their destination. At the end of the debate, they certainly may agree that it is going to take an hour.","6 passengers believe it is certainly going to take an hour. 
+8 passengers believe it may take an hour.",certainly_may
+3,40,lowhigh,"A group of 10 hikers come to a fork in the trail. They discuss which path looks like more fun to take, and it seems they may certainly hike on the path going downhill.","6 hikers think they are certainly going to hike on the path going downhill.
+8 hikers think they may hike on the path going downhill.",certainly_may
+3,41,high,10 librarians are discussing which novelist to invite for a book reading. It seems they are certainly going to invite Sue Monk Kidd.,"6 librarians vote to invite Sue Monk Kidd.
+8 librarians vote to invite Sue Monk Kidd.",certainly_might
+3,42,low,"A group of 10 coworkers want to go on vacation together. After discussing, they might all go to Paris together.","6 coworkers want to go to Paris together.
+8 coworkers want to go to Paris together.",certainly_might
+3,43,highlow,"A book club is choosing the next book to read. After the 10 members vote, it seems they definitely may read “Great Expectations”.","6 members say they definitely want to read ""Great Expectations"" next.
+8 members say they may want to read ""Great Expectations"" next.",definitely_may
+3,44,lowhigh,10 cooks at a restaurant are discussing next week’s menu. It seems they may definitely serve pork chops next week.,"6 cooks decide they are definitely for serving pork chops.
+8 cooks decide they may be for serving pork chops.",definitely_may
+3,45,high,"10 children discuss what to do after school. After they discuss their options, they are definitely going to choose to play freeze tag.","6 children think playing freeze tag is the best thing to do after school.
+8 children think playing freeze tag is the best thing to do after school.",definitely_might
+3,46,low,"10 astronomers discover a new star and discuss what to name it. After casting their votes, they might name the star Caerus.","6 astronomers think Caerus is the best name for the star.
+8 astronomers think Caerus is the best name for the star.",definitely_might
+3,47,highlow,"A group of 10 investors discuss which industry to invest in. By the end of the debate, it seems they probably might invest in solar energy.","6 investors decide they probably want to invest in solar energy.
+7 investors decide they might want to invest in solar energy.",probably_might
+3,48,lowhigh,"10 committee members are deciding the name for a new park. After discussing, they might probably name the new park after President Obama.","6 members claim they are probably going to vote to name the park after President Obama.
+7 members claim they might vote to name the park after President Obama.",probably_might
+4,1,low,"A group of friends has lost their 11th member. They take bets on where she might be, and decide that she might have run off to take a nap.","6 friends bet she had run off to take a nap.
+7 friends bet she had run off to take a nap.",probably_might
+4,2,highlow,"Jenny and her 9 friends have a gambling problem. They take bets on whether their food is going to arrive in the next half hour, and decide that it certainly may arrive soon.","6 people bet that the food is certainly going to arrive soon.
+8 people bet that the food may arrive soon.",certainly_may
+4,3,lowhigh,"10 club members vote on who to elect treasurer. At the end, they think that Flora may definitely become treasurer.","6 members think Flora is definitely going to become treasurer.
+8 members think Flora may become treasurer.",definitely_may
+4,4,high,"10 colleagues are trying to figure out where to have their bi-annual company dinner, after a discussion, it seems like they are definitely going to go to Chili’s.","6 members support going to Chili’s.
+8 members support going to Chili’s.",definitely_might
+4,5,low,"The board is hiring a new secretary. 10 members meet to discuss a particular candidate, and in the end, it seems that Suzan might get the job.","6 members are in favor of Suzan getting the job.
+8 members are in favor of Suzan getting the job.",certainly_might
+4,6,highlow,"10 men on the Elk Lodge committee are voting on the chili contest. After discussing the nuanced flavors of the various chilies, it seems that the jerky chili probably might win.","6 men agree that the jerky chili probably tastes the best.
+7 men agree that the jerky chili might taste the best.",probably_might
+4,7,lowhigh,"The 10 Girl Scouts of Troop 47 are voting on the Girl of the Year. After discussing the merits of each girl's actions, it seems that Daisy may certainly receive the honor.","6 girls say they certainly want Daisy to receive the honor.
+8 girls say they may want Daisy to receive the honor.",certainly_may
+4,8,high,"The 10 Boy Scouts of Troop 19 are voting on the best campground. After discussing the merits of each option, it seems that Elk Ridge Lake is certainly going to be voted the best.","6 boys believe Elk Ridge Lake is the best.
+8 boys believe Elk Ridge Lake is the best.",certainly_may
+4,9,low,"Ms. Marselle’s 10 kindergarteners are arguing about which book to read for story time. When Ms. Marselle finally gets them to quiet down, it seems that they might agree to read ""Annie and the Regular-sized Carrot"".","6 kindergarteners say they agree to read “Annie and the Regular-sized Carrot"".
+8 kindergarteners say they agree to read “Annie and the Regular-sized Carrot"".",definitely_might
+4,10,highlow,"10 children are trying to decide what to do on a very hot day, they debate, and it seems they probably might go swimming.","6 children express they probably want to go swimming. 
+7 children express they might want to go swimming.",probably_might
+4,11,lowhigh,"10 friends are trying to decide what to bring to the picnic, and they decide they might probably bring burgers.","6 friends agree they probably support bringing burgers.
+7 friends agree they might support bringing burgers.",probably_might
+4,12,high,"10 people get stuck in an elevator, and discuss what the best fruit is to pass the time. They conclude that watermelon is certainly the best fruit.","6 people conclude that watermelon is the best fruit.
+8 people conclude that watermelon is the best fruit.",certainly_might
+4,13,low,"A group of 10 friends are deciding whether or not to buy tickets to the new Jonas Brothers concert. After further discussion, they might go to the concert.","6 friends support going to the concert.
+8 friends support going to the concert.",certainly_might
+4,14,highlow,A family of 10 is deciding where to go on vacation. They ultimately decide that they definitely might visit Hawaii.,"6 family members say they are definitely going to vote for Hawaii.
+8 family members say they might vote for Hawaii.",definitely_might
+4,15,lowhigh,10 volunteers are working at the adoption center when someone comes in with a stray cat for them. The volunteers are deciding what they’re going to name the cat. They decide that they may definitely name the cat Toonces.,"6 volunteers say that they definitely agree to name the cat Toonces.
+8 volunteers say that they may agree to name the cat Toonces.",definitely_may
+4,16,high,"A 10 person group is trying to come up with a name for their band. After much deliberation, they are definitely going to name themselves The Yellow Jackets.","6 group members want to name themselves The Yellow Jackets.
+8 group members want to name themselves The Yellow Jackets.",definitely_may
+4,17,low,"10 students need to elect their class president. By general consensus, they might elect Alex.","6 students are going to vote for Alex.
+8 students are going to vote for Alex.",definitely_might
+4,18,highlow,10 students on the student council must vote for someone to be Homecoming Queen. They certainly may vote for Natalie.,"6 students are certainly going to vote for Natalie.
+8 students may vote for Natalie.",certainly_may
+4,19,lowhigh,10 coworkers are choosing which book they would bring if they were stranded on a desert island. They say it might certainly be “The Swiss Family Robinson”.,"6 coworkers admit they are certainly going to choose “The Swiss Family Robinson”.
+8 coworkers admit they might choose “The Swiss Family Robinson”.",certainly_might
+4,20,high,"10 lab members are choosing which day would work best for their end of year party. After they all respond, it seems that Tuesday is definitely going to work for the party.","6 lab members agree Tuesday works for the party.
+8 lab members agree Tuesday works for the party.",definitely_may
+4,21,low,"10 ladies on the church committee are voting on the best pie competition. After deliberation, Mrs. Gherkin’s Blueberry pie may win the purple ribbon.","6 ladies on the church committee are going to vote for Mrs. Gherkin’s blueberry pie.
+8 ladies on the church committee are going to vote for Mrs. Gherkin’s blueberry pie.",certainly_may
+4,22,highlow,"At the dog show a committee of 10 judges discusses which dog should win Crowd Favorite, and concludes that Kibbles the wiener dog certainly may get the prize.","6 judges conclude Kibbles certainly deserves the prize.
+8 judges conclude Kibbles may deserve the prize.",certainly_may
+4,23,lowhigh,"The office has a budget excess and 10 employees need to decide what supplies they most need. After arguing, it seems that they might certainly get a new copy machine.","6 employees decide they certainly need a new copy machine.
+8 employees decide they might need a new copy machine.",certainly_might
+4,24,high,"One of the programs in the Parks and Recreation department is going to lose funding, 10 heads of department meet to discuss which is the least valuable, and conclude that they are certainly going to shut down animal control.","6 heads of department conclude that animal control is the least valuable.
+8 heads of department conclude that animal control is the least valuable.",certainly_might
+4,25,low,"10 friends are graduating from college and have to decide where to have their party. As the day gets closer, it seems like they may rent an Airbnb.","6 friends agree they are going to support renting an Airbnb.
+8 friends agree they are going to support renting an Airbnb.",definitely_may
+4,26,highlow,"10 family members are trying to choose where to have their reunion. They decide to take a vote, and it seems they definitely may have it at the park.","6 family members claim they are definitely going to vote to have it at the park. 
+8 family members claim they may vote to have it at the park.",definitely_may
+4,27,lowhigh,"10 friends want to go see a new movie, but are having a hard time deciding which one. They talk it over, and it seems they might definitely go to see ""Endgame"".","6 friends claim they are definitely in favor of going to see ""Endgame"".
+8 friends claim they might be in favor of going to see ""Endgame"".",definitely_might
+4,28,high,"At the state fair, 10 judges vote on the best looking pig, and decide it is definitely Swiney-Todd.","6 judges decide it is Swiney-Todd.
+8 judges decide it is Swiney-Todd.",definitely_might
+4,29,low,"10 members of a fraternity are deciding what to invest in. After discussion, it seems they might buy a houseboat.","6 members back buying a houseboat. 
+7 members back buying a houseboat.",probably_might
+4,30,highlow,"10 roommates are figuring out where they are going out for dinner. After much deliberation, the group probably might go to Thai Canteen.","6 roommates say they are probably going to Thai Canteen.
+7 roommates say they might go to Thai Canteen.",probably_might
+4,31,lowhigh,"10 employees are trying to decide what to give their boss for her birthday. After some debate, it seems they may probably give their boss a gift certificate.","6 employees agree they probably support giving their boss a gift certificate.
+7 employees agree they may support giving their boss a gift certificate.",probably_may
+4,32,high,"A large family just adopted a puppy. 10 family members want to choose the name for their new puppy together. After discussing, they are probably going to name the puppy Maslow.","6 family members want to name the puppy Maslow.
+7 family members want to name the puppy Maslow.",probably_may
+4,33,low,"10 friends are making plans for the weekend. After some debate, they may go to the beach.","6 friends want to go to the beach.
+7 friends want to go to the beach.",probably_may
+4,34,highlow,"10 students decide to form a study group. They discuss what day of the week to meet, and it seems they probably may meet on Tuesdays.","6 students decide they probably prefer to meet on Tuesdays.
+7 students decide they may prefer to meet on Tuesdays.",probably_may
+4,35,lowhigh,"10 singers want to perform a musical together. They vote to decide which musical to perform, and it seems they may probably perform “Chicago”.","6 singers say they are probably going to vote to perform “Chicago”.
+7 singers say they may vote to perform “Chicago”.",probably_may
+4,36,high,"10 neighbors are deciding how to repair their neighborhood. After discussing, they are probably going to choose to fill the potholes.","6 neighbors are in favor of filling the potholes.
+7 neighbors are in favor of filling the potholes.",probably_may
+4,37,low,"10 teachers in the history department discuss choosing a movie to show their students. After some debate, they may show “Gladiator” to their students.","6 teachers are for showing “Gladiator”.
+7 teachers are for showing “Gladiator”.",probably_may
+4,38,highlow,"10 children want to have a tea party together. They vote on what kind of tea to drink, and probably may choose peppermint.","6 children admit they are probably going to choose peppermint.
+7 children admit they may choose peppermint.",probably_may
+4,39,lowhigh,"10 passengers on a train are guessing how long it is going to take to reach their destination. At the end of the debate, they may certainly agree that it is going to take an hour.","6 passengers believe it is certainly going to take an hour. 
+8 passengers believe it may take an hour.",certainly_may
+4,40,high,"A group of 10 hikers come to a fork in the trail. They discuss which path looks like more fun to take, and it seems they are certainly going to hike on the path going downhill.","6 hikers think they are going to hike on the path going downhill.
+8 hikers think they are going to hike on the path going downhill.",certainly_may
+4,41,low,10 librarians are discussing which novelist to invite for a book reading. It seems they might invite Sue Monk Kidd.,"6 librarians vote to invite Sue Monk Kidd.
+8 librarians vote to invite Sue Monk Kidd.",certainly_might
+4,42,highlow,"A group of 10 coworkers want to go on vacation together. After discussing, they certainly might all go to Paris together.","6 coworkers decide they certainly want to go to Paris together.
+8 coworkers decide they might want to go to Paris together.",certainly_might
+4,43,lowhigh,"A book club is choosing the next book to read. After the 10 members vote, it seems they may definitely read “Great Expectations”.","6 members say they definitely want to read ""Great Expectations"" next.
+8 members say they may want to read ""Great Expectations"" next.",definitely_may
+4,44,high,10 cooks at a restaurant are discussing next week’s menu. It seems they are definitely going to serve pork chops next week.,"6 cooks are for serving pork chops.
+8 cooks are for serving pork chops.",definitely_may
+4,45,low,"10 children discuss what to do after school. After they discuss their options, they might choose to play freeze tag.","6 children think playing freeze tag is the best thing to do after school.
+8 children think playing freeze tag is the best thing to do after school.",definitely_might
+4,46,highlow,"10 astronomers discover a new star and discuss what to name it. After casting their votes, they definitely might name the star Caerus.","6 astronomers think Caerus is definitely the best name for the star.
+8 astronomers think Caerus might be the best name for the star.",definitely_might
+4,47,lowhigh,"A group of 10 investors discuss which industry to invest in. By the end of the debate, it seems they might probably invest in solar energy.","6 investors decide they probably want to invest in solar energy.
+7 investors decide they might want to invest in solar energy.",probably_might
+4,48,high,"10 committee members are deciding the name for a new park. After discussing, they might name the new park after President Obama.","6 members vote to name the park after President Obama.
+7 members vote to name the park after President Obama.",probably_might

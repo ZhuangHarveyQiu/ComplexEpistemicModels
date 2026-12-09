@@ -1,0 +1,9 @@
+arrangement,parenthetical,reply
+highlow,no,Janet must probably be using the restroom.
+lowhigh,no,Janet probably must be using the restroom.
+highonly,no,Janet must be using the restroom.
+lowonly,no,Janet is probably using the restroom.
+highlow,yes,"Janet must, the manager said, probably be using the restroom."
+lowhigh,yes,"Janet probably, the manager said, must be using the restroom."
+highonly,yes,"Janet, the manager said, must be using the restroom."
+lowonly,yes,"Janet, the manager said, is probably using the restroom."

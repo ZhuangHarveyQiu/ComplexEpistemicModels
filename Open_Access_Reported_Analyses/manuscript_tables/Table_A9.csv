@@ -1,0 +1,11 @@
+Family,Model,Warmup per chain,Draws per chain,Max R̂,Min bulk ESS,Min tail ESS,Div.
+Full,e1 logit,4000,4000,1.0041,917.60,1698.24,0
+Full,e1 raw,2000,2000,1.0076,588,591,0
+Full,e2 logit,2000,2000,1.0058,480,499,0
+Full,e2 raw,4000,4000,1.0033,994.89,1204.22,0
+Combination,e1 logit,2000,2000,1.0075,485.47,495.28,0
+Combination,e1 raw,2000,2000,1.0064,597.26,706.75,0
+Combination,e1 raw wide,4000,4000,1.0042,1040.64,1326.54,0
+Combination,e2 logit,2000,2000,1.0063,492.71,879.42,0
+Combination,e2 raw,2000,2000,1.0088,412.38,598.55,0
+Combination,e2 raw wide,4000,4000,1.0073,1005.51,1775.79,0

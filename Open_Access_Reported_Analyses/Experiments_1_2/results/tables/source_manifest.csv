@@ -1,0 +1,11 @@
+file,bytes,sha256
+inputs/Data_Analysis/1_stats_ready.csv,148632,4826e0dbaee044b14ff78c931b2b6e67afb6d937ff515e83c1110824a797ca1c
+inputs/Data_Analysis/2_stats_ready.csv,132550,68de9052d67d3c2ae0db21a47248715fb679b1d70599b1cb93c314005ac4b932
+inputs/Stimuli/Experiment 1 & 2/list1.csv,7463,c0505ec057737df694fb979be05f380386ca066ad947d588734cc8047aca42bd
+inputs/Stimuli/Experiment 1 & 2/list2.csv,7410,cb4531d86902e11b9b43916f7075d3a43517afcdd4ce35232150ed213ae1b59d
+inputs/Stimuli/Experiment 1 & 2/list3.csv,7448,69cff76b2803321623c6a94eedb6a9e0e4d7a47953c35dda1985444c1597ce50
+inputs/Stimuli/Experiment 1 & 2/list4.csv,7460,9a62a58212ce368f91e8af4a25f0a1280c9921064b02c2a5ba3995b85a5df430
+inputs/Stimuli/Experiment 1 & 2/list5.csv,7460,1c1f8b50aaabeb7762590710b49384a98719612d67c8c18d4a2710efbc6c98a7
+inputs/Stimuli/Experiment 1 & 2/list6.csv,7467,3f8e88f821dd192a2461d8a4ccbf6baff6dff44167c68724105adc5c4e9a37de
+inputs/Stimuli/Experiment 1 & 2/list7.csv,7455,70794b18c2e0a465e6e199655bf612cf4aca9818bca1bc0467665e720da1df40
+inputs/Stimuli/Experiment 1 & 2/list8.csv,7423,a641fda58db34903cf27fa273964d86ccaa0e59bd6e64ada3bae5952bc781d6a

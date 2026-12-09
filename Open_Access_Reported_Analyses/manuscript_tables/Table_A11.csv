@@ -1,0 +1,5 @@
+Exp,Model,Means covered,SDs covered,Near ceiling covered,Predictions outside scale %
+1,raw,8 / 8,8 / 8,5 / 8,8.02
+1,logit,8 / 8,0 / 8,0 / 8,0.00
+2,raw,8 / 8,8 / 8,5 / 8,6.34
+2,logit,8 / 8,0 / 8,1 / 8,0.00

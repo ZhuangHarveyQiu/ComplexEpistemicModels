@@ -1,0 +1,56 @@
+[
+  {
+    "fit": "exp1_logit",
+    "prior_sd": 0.5,
+    "n_obs": 1408,
+    "n_subj": 88,
+    "n_item": 32,
+    "rhat_max": 1.0069353580474854,
+    "ess_min": 270.03111068557075
+  },
+  {
+    "fit": "exp2_logit",
+    "prior_sd": 0.5,
+    "n_obs": 1280,
+    "n_subj": 80,
+    "n_item": 32,
+    "rhat_max": 1.0027580261230469,
+    "ess_min": 498.58793624354735
+  },
+  {
+    "fit": "exp1_logit",
+    "prior_sd": 1.0,
+    "n_obs": 1408,
+    "n_subj": 88,
+    "n_item": 32,
+    "rhat_max": 1.0083551406860352,
+    "ess_min": 393.6349421136466
+  },
+  {
+    "fit": "exp2_logit",
+    "prior_sd": 1.0,
+    "n_obs": 1280,
+    "n_subj": 80,
+    "n_item": 32,
+    "rhat_max": 1.0037012100219727,
+    "ess_min": 625.8902478968873
+  },
+  {
+    "fit": "exp1_logit",
+    "prior_sd": 2.0,
+    "n_obs": 1408,
+    "n_subj": 88,
+    "n_item": 32,
+    "rhat_max": 1.0053309202194214,
+    "ess_min": 443.61071091774437
+  },
+  {
+    "fit": "exp2_logit",
+    "prior_sd": 2.0,
+    "n_obs": 1280,
+    "n_subj": 80,
+    "n_item": 32,
+    "rhat_max": 1.011629343032837,
+    "ess_min": 348.9306856424279
+  }
+]

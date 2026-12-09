@@ -1,0 +1,5 @@
+Prompt,Larger-vote choices,Smaller-vote choices,Total,Larger-vote % [CI]
+High,1083,69,1152,"94.01 [89.67, 97.31]"
+Low,587,565,1152,"50.95 [42.27, 59.38]"
+High–Low,766,386,1152,"66.49 [60.24, 72.48]"
+Low–High,709,443,1152,"61.55 [55.38, 67.71]"

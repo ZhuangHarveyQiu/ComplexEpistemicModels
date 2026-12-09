@@ -1,0 +1,13 @@
+Comparison,Observed points,Bootstrap 95% CI,Logit estimate [95% CrI]
+High − Low,19.74,"[15.55, 23.93]","1.69 [1.38, 2.01]"
+High–Low − High,−17.43,"[−20.86, −13.92]","−1.59 [−1.82, −1.36]"
+Low–High − High,−15.81,"[−19.38, −12.27]","−1.47 [−1.71, −1.24]"
+High–Low − Low,2.30,"[−0.99, 5.50]","0.10 [−0.10, 0.30]"
+Low–High − Low,3.92,"[0.67, 7.15]","0.22 [0.02, 0.43]"
+Order averaged,1.62,"[−1.32, 4.61]","0.12 [−0.02, 0.26]"
+Order without parenthetical,0.75,"[−3.11, 4.60]","0.05 [−0.12, 0.23]"
+Order with parenthetical,2.49,"[−2.05, 7.10]","0.18 [0.00, 0.37]"
+Order × parenthetical,1.74,"[−4.30, 7.66]","0.13 [−0.10, 0.37]"
+Parenthetical High,−1.05,"[−5.33, 3.53]","−0.47 [−0.75, −0.18]"
+Parenthetical Low,6.42,"[2.25, 10.45]","0.43 [0.26, 0.60]"
+Parenthetical × strength,7.46,"[1.85, 12.94]","0.90 [0.58, 1.21]"

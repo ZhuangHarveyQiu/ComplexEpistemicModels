@@ -1,0 +1,6 @@
+Model,Warmup per chain,Draws per chain,Max R̂,Min bulk ESS,Min tail ESS,Div.
+Primary single,2000,2000,1.0083,575.05,1208.50,0
+Primary complex,2000,2000,1.0031,1396.51,1251.17,0
+Complex without probably,2000,2000,1.0034,1474.13,1550.89,0
+Combination,4000,4000,1.0034,1213.16,815.93,0
+Combination wider prior,4000,4000,1.0067,976.24,1214.84,0

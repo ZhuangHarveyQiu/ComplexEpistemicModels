@@ -1,0 +1,28 @@
+{
+  "model": "e2_logit",
+  "trials": 1280,
+  "pairs": 8,
+  "participants": 80,
+  "items": 32,
+  "draws_per_chain": 2000,
+  "warmup_per_chain": 2000,
+  "chains": 4,
+  "order_SD_prior_scale": 0.5,
+  "divergences": 0,
+  "max_rhat": 1.006277,
+  "min_ess_bulk": 492.711313,
+  "min_ess_tail": 879.418445,
+  "posterior_predictive_outside_0_100": 0.0,
+  "prior_predictive_native_quantiles": [
+    0.011078952089179564,
+    72.78981713672036,
+    99.99836019366582
+  ],
+  "prior_predictive_outside_0_100": 0.0,
+  "seconds": 28.296308040618896,
+  "pymc": "5.28.5",
+  "arviz": "0.22.0",
+  "pop_max_rhat": 1.00627709,
+  "pop_min_ess_bulk": 492.7113129,
+  "pop_min_ess_tail": 879.41844523
+}

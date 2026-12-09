@@ -1,0 +1,17 @@
+{
+  "model": "e1_raw",
+  "observations": 2816,
+  "participants": 88,
+  "items": 32,
+  "seconds": 43.07642602920532,
+  "chains": 4,
+  "draws_per_chain": 2000,
+  "warmup_per_chain": 2000,
+  "divergences": 0,
+  "max_rhat": 1.01,
+  "min_ess_bulk": 588.0,
+  "min_ess_tail": 591.0,
+  "pymc": "5.28.5",
+  "arviz": "0.22.0",
+  "predicted_fraction_outside_0_100": 0.08016867897727273
+}
